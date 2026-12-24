@@ -1,0 +1,16 @@
+.csgift-rules td, .csgift-rules th { vertical-align: middle; }
+.csgift-rules .csgift-col-on  { width: 40px; text-align: center; }
+.csgift-rules .csgift-col-cond { width: 26%; }
+.csgift-rules .csgift-col-cond td, .csgift-cond { margin-top: 8px; }
+.csgift-cond label { display: block; font-size: 12px; color: #50575e; }
+.csgift-cond .description { margin: 4px 0 0; }
+.csgift-rules .csgift-col-gift{ width: 28%; }
+.csgift-rules .csgift-col-qty { width: 70px; }
+.csgift-rules .csgift-col-date{ width: 140px; }
+.csgift-remove-rule { font-size: 20px; line-height: 1; text-decoration: none; }
+.csgift-status { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 12px; background: #f0f0f1; }
+.csgift-status-active      { background: #d1f2d9; color: #135e24; }
+.csgift-status-scheduled   { background: #e5f0fb; color: #0a4b78; }
+.csgift-status-expired,
+.csgift-status-disabled    { background: #f0f0f1; color: #50575e; }
+.csgift-status-unavailable { background: #fcf0d1; color: #8a5a00; }
